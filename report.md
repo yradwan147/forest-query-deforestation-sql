@@ -111,6 +111,21 @@ If countries were grouped by percent forestation in quartiles, the group
 with the most countries in 2016 was the **0 – 25 %** quartile, with
 **85 countries**.
 
+#### Table 3.3a — Same question, but with statistical quartiles (`NTILE(4)`)
+
+| Statistical quartile (NTILE) | # countries | min % | max % |
+|------------------------------|-------------|-------|-------|
+| Q1 (lowest 25 %)             | 51          | 0.00  | 11.03 |
+| Q2                           | 51          | 11.18 | 32.70 |
+| Q3                           | 51          | 32.71 | 48.38 |
+| Q4 (highest 25 %)            | 51          | 49.76 | 98.26 |
+
+The fixed-band view above tells you about *absolute* forest cover (most of
+the world has under a quarter of its land forested); the statistical-quartile
+view here tells you about a country's *relative* position. Both are
+useful — the former for ecological context, the latter for ranking-style
+narratives.
+
 #### Table 3.4 — All 4th-quartile countries (>75 % forest) in 2016
 
 | Country                   | Region                      | % forest |
