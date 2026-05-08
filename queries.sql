@@ -16,8 +16,13 @@
 
 -- =============================================================================
 -- 0) Building the FORESTATION view
---    Joins all three tables on (country_code, country_name) plus year, and
---    derives a percent-forest column by converting land area to sq km first.
+--    Joins forest_area + land_area on (country_code, country_name, year) and
+--    then attaches region/income via regions on country_code only. We do NOT
+--    also match on country_name when joining regions, because regions has a
+--    handful of countries whose names differ slightly from the area tables
+--    (suffix/spelling differences) — including country_name in that USING
+--    clause silently drops 162 rows. country_code uniquely identifies a
+--    country, so it is the correct sole join key for regions.
 -- =============================================================================
 CREATE OR REPLACE VIEW forestation AS
 SELECT
@@ -35,7 +40,7 @@ SELECT
     END                                   AS pct_forest
 FROM forest_area f
 JOIN land_area  l USING (country_code, country_name, year)
-JOIN regions    r USING (country_code, country_name);
+JOIN regions    r USING (country_code);
 
 
 -- =============================================================================

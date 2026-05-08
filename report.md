@@ -40,22 +40,27 @@ was **Latin America & Caribbean**, with **51.03 %**, and the region with the
 lowest relative forestation was **Middle East & North Africa**, with
 **1.78 %**.
 
+So between 1990 and 2016 the world's percent forestation has decreased by
+roughly **1.04 percentage points**, with the largest regional drop in
+**Latin America & Caribbean** (−4.87 pp) and **Sub-Saharan Africa** (−3.11
+pp), while every other region modestly gained.
+
 #### Table 2.1 — Regional percent forestation, 1990 vs 2016
 
 | Region                         | % forest 1990 | % forest 2016 | Δ pp     |
 |--------------------------------|---------------|---------------|----------|
 | Latin America & Caribbean      | 51.03 %       | 46.16 %       | −4.87    |
-| Europe & Central Asia          | 37.29 %       | 38.04 %       | +0.75    |
+| Europe & Central Asia          | 37.26 %       | 38.04 %       | +0.78    |
 | North America                  | 35.65 %       | 36.04 %       | +0.39    |
 | **World (aggregate)**          | **32.42 %**   | **31.38 %**   | **−1.04**|
-| Sub-Saharan Africa             | 30.65 %       | 28.72 %       | −1.93    |
-| East Asia & Pacific            | 25.57 %       | 26.29 %       | +0.72    |
+| Sub-Saharan Africa             | 30.67 %       | 27.56 %       | −3.11    |
+| East Asia & Pacific            | 25.77 %       | 26.36 %       | +0.59    |
 | South Asia                     | 16.51 %       | 17.51 %       | +1.00    |
 | Middle East & North Africa     | 1.78 %        | 2.07 %        | +0.29    |
 
 Of the seven regions, **two — Latin America & Caribbean and Sub-Saharan
 Africa — saw their absolute forest area decrease** between 1990 and 2016
-(LAC lost ~991 thousand sq km, SSA lost ~403 thousand sq km). Together those
+(LAC lost ~992 thousand sq km, SSA lost ~400 thousand sq km). Together those
 two regions account for the entire global loss; every other region modestly
 gained forest. The drop in LAC alone is roughly the size of Egypt.
 
@@ -98,8 +103,8 @@ decline and hopefully spearhead remedial efforts.
 | Quartile (% forest in 2016) | # countries |
 |-----------------------------|-------------|
 | 0 – 25 %                    | 85          |
-| 25 – 50 %                   | 68          |
-| 50 – 75 %                   | 37          |
+| 25 – 50 %                   | 72          |
+| 50 – 75 %                   | 38          |
 | 75 – 100 %                  | 9           |
 
 If countries were grouped by percent forestation in quartiles, the group
@@ -120,7 +125,7 @@ with the most countries in 2016 was the **0 – 25 %** quartile, with
 | Lao PDR                   | East Asia & Pacific         | 82.11 %  |
 | Solomon Islands           | East Asia & Pacific         | 77.86 %  |
 
-In 2016, **90** countries had a percent forestation higher than the
+In 2016, **94** countries had a percent forestation higher than the
 **United States** (whose own value was **33.93 %**).
 
 ## 4. Recommendations
